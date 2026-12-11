@@ -2,7 +2,7 @@
 import random
 from datetime import date
 import calendar
-from Catalogo import productos
+from Catalog import productos
 from openpyxl import Workbook
 
 #random.seed(2025)
